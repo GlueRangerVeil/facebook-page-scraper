@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/aTCg1mhaQHsA5JUh3">
+<a href="https://share.google/pbk84G3zxWf3G4SRs">
   <img src="https://img.shields.io/badge/🚀_GET_SCRAPER-3B82F6?style=for-the-badge&logo=facebook&logoColor=white&labelColor=2563EB" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/aTCg1mhaQHsA5JUh3">
+<a href="https://share.google/pbk84G3zxWf3G4SRs">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_SOURCE-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1D4ED8" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/aTCg1mhaQHsA5JUh3">
+<a href="https://share.google/pbk84G3zxWf3G4SRs">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1E3A8A" height="50"/>
 </a>
 
@@ -231,7 +231,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/aTCg1mhaQHsA5JUh3">
+<a href="https://share.google/pbk84G3zxWf3G4SRs">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_SCRAPER-3B82F6?style=for-the-badge&logo=facebook&logoColor=white&labelColor=2563EB" height="55"/>
 </a>
 
